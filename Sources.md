@@ -1,5 +1,8 @@
 
-[Scherzo di Follia by Pierre-Louis Pierson](https://www.metmuseum.org/art/collection/search/285608)
+
+# Classic photographers
+
+[[Pierre-Louis Pierson]]
 
 
 [Anna Atkins](https://www.metmuseum.org/art/collection/search?q=Anna+Atkins&sortBy=Relevance)
