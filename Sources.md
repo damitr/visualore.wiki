@@ -10,3 +10,5 @@
 [[William Henry Fox Talbot]]
 
 [[Josef Maria Eder]]
+
+[[Harold Edgerton]]
