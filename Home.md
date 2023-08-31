@@ -1,4 +1,4 @@
-![]([[images/style/visualore-header.svg]])
+![](images/style/visualore-header.svg)
 
 Welcome to the VisuaLore wiki!
 
